@@ -201,7 +201,7 @@ Me enfoco en desarrollar proyectos que fortalezcan mis habilidades en reconocimi
 ##  Contact | Contacto
 
 <p align="center">   <a href="https://www.linkedin.com/in/melani-g-espina-computer">     <img src="https://img.shields.io/badge/LinkedIn-D8C8EB?style=for-the-badge&logo=linkedin&logoColor=514269"/>   </a>  
-<a href="mailto:YOUR_EMAIL">     <img src="https://img.shields.io/badge/Email-D8C8EB?style=for-the-badge&logo=gmail&logoColor=514269"/>   </a> </p>
+<a href="mailto:guadalupe.espina.rdz@gmail.com">     <img src="https://img.shields.io/badge/Email-D8C8EB?style=for-the-badge&logo=gmail&logoColor=514269"/>   </a> </p>
 
 <p align="center">   <em>Thanks for visiting my profile! | ¡Gracias por visitar mi perfil!</em> </p>
 
